@@ -1,0 +1,53 @@
+/* Page spacing */
+body {
+    background-color: #f8f9fa;
+}
+
+/* Dropdown button */
+#courseBtn {
+    min-width: 200px;
+}
+
+/* Dropdown menu custom style */
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    margin-top: 5px;
+    min-width: 200px;
+    border-radius: 6px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+}
+
+/* Show dropdown (used by JS) */
+.dropdown-menu.show {
+    display: block;
+}
+
+/* Dropdown items */
+.dropdown-item {
+    padding: 10px 15px;
+    font-size: 15px;
+}
+
+/* Hover effect */
+.dropdown-item:hover {
+    background-color: #0d6efd;
+    color: white;
+}
+
+/* Smooth opening animation */
+.dropdown-menu {
+    animation: fadeDown 0.3s ease;
+}
+
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

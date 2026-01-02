@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>LocalStorage Example</title>
+</head>
+<body>
+
+    <h2>LocalStorage Demo</h2>
+    <p>Open Console to see the output</p>
+
+    <script>
+        // Store simple values
+        localStorage.setItem("username", "VJ");
+        localStorage.setItem("age", 19);
+
+        // Get data
+        console.log(localStorage.getItem("username"));
+
+        // Remove specific data
+        localStorage.removeItem("age");
+
+        // Clear all data (comment this if you want to keep other items)
+        // localStorage.clear();
+
+        // Store object
+        const user = { name: "VJ", role: "Student" };
+        localStorage.setItem("user", JSON.stringify(user));
+
+        // Retrieve object
+        const storedUser = JSON.parse(localStorage.getItem("user"));
+        console.log(storedUser.name);
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Example</title>
+</head>
+<body>
+
+    <h1 id="title">Welcome To DOM</h1>
+    <button onclick="changeText()">Click Now</button>
+
+    <p id="para">Learning DOM in JavaScript</p>
+    <button onclick="changeColor()">Change Color</button>
+
+    <br><br>
+
+    <button onclick="addItem()">Add Item</button>
+    <ul id="list"></ul>
+
+    <script>
+        function changeText() 
+        {
+            document.getElementById("title").innerHTML =
+                "DOM is Document Object Model!!!";
+        }
+
+        function changeColor() 
+        {
+            document.getElementById("para").style.color = "pink";
+            document.getElementById("para").style.fontSize = "32px";
+        }
+
+        function addItem()
+        {
+            let li = document.createElement("li");
+            li.innerText = "New Item";
+            document.getElementById("list").appendChild(li);
+        }
+    </script>
+    
+        <button id="btn">Click It</button>
+        <script>
+            document.getElementById("btn").addEventListener("click",function()
+             {
+                alert("Button Clicked!!!!");
+             });
+        </script>
+        <script>
+  
+</script>
+
+</body>
+</html>

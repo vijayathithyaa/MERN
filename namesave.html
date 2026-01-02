@@ -1,0 +1,35 @@
+ 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Save Name</title>
+</head>
+<body>
+
+    <h2>Enter your name</h2>
+
+    <input id="nameInput" type="text">
+    <button onclick="addName()">Save</button>
+
+    <h3>List of Names:</h3>
+    <div id="output"></div>
+
+    <script>
+        function addName() {
+            let name = document.getElementById("nameInput").value;
+
+            if (name === "") {
+                alert("Please enter a name!");
+                return;
+            }
+
+            // Create a new line and add it to the output
+            document.getElementById("output").innerHTML += name + "<br>";
+
+            // Clear input box
+            document.getElementById("nameInput").value = "";
+        }
+    </script>
+
+</body>
+</html>
